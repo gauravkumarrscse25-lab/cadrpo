@@ -1,7 +1,6 @@
-# Do Difficulty-Aware Rewards and Curricula Help Group-Based Policy Optimization?
+# Smarter Practice or Just More Practice?
 
-Code and results for the paper *"Do Difficulty-Aware Rewards and Curricula Help Group-Based Policy Optimization?
-A Compute-Matched Study of CAdRPO on Financial Tasks"* by Gaurav Kumar, Avanish Pratap Singh, Lakshmanan Kailasam,
+Code and results for the paper *"Smarter Practice or Just More Practice? Testing Difficulty-Aware Rewards for Reinforcement Learning on Financial Tasks"* by Gaurav Kumar, Avanish Pratap Singh, Lakshmanan Kailasam,
 Indra Deep Mastan and Sanjay Kumar Singh (Indian Institute of Technology (BHU) Varanasi), submitted to IEEE Access.
 
 The study asks whether a difficulty-aware curriculum and reward improve critic-free policy optimization once their
